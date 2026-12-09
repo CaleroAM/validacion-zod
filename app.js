@@ -85,6 +85,6 @@ form.addEventListener('submit', (event) => {
         yaMostrados.add(campo);
       }
     });
-    erroresGenerales.textContent = error.errors.map((e) => e.message).join(', ');
+    erroresGenerales.textContent = error.errors.map((e) => e.message).join(' ');
   }
 });
